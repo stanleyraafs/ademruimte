@@ -1504,6 +1504,12 @@ em {
   grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
 }
+/* bij twee blokken geen lege derde kolom */
+@media (min-width: 901px) {
+  .info-grid:has(> :nth-child(2):last-child) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .info {
   padding: 1.8rem;
   border-radius: var(--radius);

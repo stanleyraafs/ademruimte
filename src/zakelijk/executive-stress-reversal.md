@@ -10,7 +10,7 @@ duur: 12 weken, in drie fasen
 waar: Op locatie in de regio of in de praktijk in Beesel
 afbeelding: /assets/img/sfeer/losse-sessie.jpg
 seoTitel: Individueel stresstraject voor professionals | Ademtherapie MKB
-description: "Executive Stress & Reversal: een traject van 12 weken voor leidinggevenden en professionals met chronische stress of dreigende uitval. Met CSR, CP-test en HRV-biofeedback. Limburg en Noord-Brabant."
+description: "Executive Stress & Reversal: een traject van 12 weken voor leidinggevenden en professionals met chronische stress of dreigende uitval. Met CSR-vragenlijst en CP-test. Limburg en Noord-Brabant."
 herkenTitel: Herkenbaar bij een medewerker?
 herken:
   - Een sleutelfiguur die al maanden op reserve draait.
@@ -21,7 +21,7 @@ voorWie: Voor sleutelfunctionarissen, leidinggevenden en professionals met chron
 verloopTitel: In drie fasen van overleven naar duurzaam presteren
 verloop:
   - titel: Gratis nulmeting
-    tekst: Met de CSR-vragenlijst, de CP-test en een HRV-meting brengen we in kaart waar de medewerker staat. Dat is het vertrekpunt, en de maatstaf voor de voortgang.
+    tekst: Met de CSR-vragenlijst en de CP-test brengen we in kaart waar de medewerker staat. Dat is het vertrekpunt, en de maatstaf voor de voortgang.
   - titel: "Fase 1 · week 1–4: roofbouw stoppen"
     tekst: Fysiek herstel via hartcoherentie en ademregulatie. Het zenuwstelsel krijgt de kans om uit de overlevingsstand te komen.
   - titel: "Fase 2 · week 5–10: reserves opbouwen"
@@ -29,7 +29,7 @@ verloop:
   - titel: "Fase 3 · week 11–12: terug op de werkvloer"
     tekst: Re-integratie en gedragsverandering. Wat is geleerd, wordt onderdeel van het werk. Samen maken we een Eerste Hulp bij Terugval-plan (EHBT).
 watKrijgJe:
-  - Een nulmeting en tussentijdse metingen (CSR, CP-test, HRV)
+  - Een nulmeting en tussentijdse metingen (CSR en CP-test)
   - Persoonlijke begeleiding gedurende 12 weken
   - Ademtechnieken die direct op het werk toepasbaar zijn
   - Een Eerste Hulp bij Terugval-plan
